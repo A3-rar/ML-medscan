@@ -41,7 +41,7 @@ python run_app.py
 
 The launcher creates `.venv`, installs `requirements.txt`, and starts Streamlit.
 Use the launcher rather than running `medscan_app.py` with Python directly.
-Choose Light, Dark, or System from the app's top-right menu to change the theme.
+Choose Light, Dark, or System from the app menu's Settings to change the theme.
 
 To open the app on another device connected to the same Wi-Fi, use the
 `Network URL` printed by Streamlit (for example, `http://192.168.1.8:8501`),

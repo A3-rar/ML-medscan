@@ -1,0 +1,8 @@
+{
+  "datasets": [
+    {
+      "name": "MedScan disease symptoms",
+      "file": "data/diseaseSymptomComb.csv"
+    }
+  ]
+}

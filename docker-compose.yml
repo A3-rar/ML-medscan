@@ -1,0 +1,17 @@
+services:
+  medscan:
+    build: .
+    ports:
+      - "${HOST_PORT:-8501}:${PORT:-8501}"
+    environment:
+      PORT: "${PORT:-8501}"
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import os, urllib.request; urllib.request.urlopen('http://localhost:' + os.getenv('PORT', '8501') + '/_stcore/health')"
+      interval: 30s
+      timeout: 10s
+      retries: 3

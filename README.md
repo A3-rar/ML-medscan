@@ -1,6 +1,6 @@
 # MedScan
 
-MedScan is a student portfolio project: a Streamlit symptom-search prototype built
+MedScan is a portfolio project: a Streamlit symptom-search prototype built
 with Python and scikit-learn. It compares selected symptoms with the included
 condition profiles and ranks the closest matches.
 
@@ -87,7 +87,7 @@ python -m pytest -q
 
 ## Important
 
-MedScan is an informational student project, not a medical diagnosis. Match scores
+MedScan is an informational project, not a medical diagnosis. Match scores
 measure overlap with dataset profiles and are not clinical probabilities. The
 dataset and model have not been clinically validated; do not use the app to make
 healthcare decisions. Some conditions have very few training examples, so results

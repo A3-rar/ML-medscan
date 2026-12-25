@@ -1,3 +1,5 @@
+<img width="1917" height="987" alt="Dashboard Picture" src="https://github.com/user-attachments/assets/d87dba7b-2c0b-460d-89ef-c771f20ce0cc" />
+
 # MedScan
 
 MedScan is a portfolio project: a Streamlit symptom-search prototype built
